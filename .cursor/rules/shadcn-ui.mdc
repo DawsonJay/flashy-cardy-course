@@ -1,0 +1,48 @@
+---
+alwaysApply: true
+---
+# shadcn/ui Component Library
+
+This project uses **shadcn/ui** for all UI elements. shadcn/ui is already initialized in this project as evidenced by [components.json](mdc:components.json).
+
+## Configuration
+
+The project is configured with the following shadcn/ui settings:
+- **Style**: New York
+- **TypeScript**: Enabled (tsx: true)
+- **React Server Components**: Enabled (rsc: true)
+- **CSS Framework**: Tailwind CSS with CSS variables
+- **Base Color**: Slate
+- **Icon Library**: Lucide
+- **Component Path**: `@/components/ui`
+
+## Installation Commands
+
+### If shadcn/ui is not initialized (should not be needed for this project):
+```bash
+npx shadcn@latest init
+```
+
+### To add specific components:
+```bash
+npx shadcn@latest add [component-name]
+```
+
+**Examples:**
+- `npx shadcn@latest add button`
+- `npx shadcn@latest add card`
+- `npx shadcn@latest add input`
+- `npx shadcn@latest add dialog`
+
+## Usage Guidelines
+
+1. **Always use shadcn/ui components** for UI elements instead of creating custom components from scratch
+2. Import components from `@/components/ui/[component-name]`
+3. Customize components through Tailwind CSS classes and component variants
+4. Check the [shadcn/ui documentation](https://ui.shadcn.com) for available components and usage examples
+
+## File Structure
+
+- UI components are located in `src/components/ui/`
+- Utility functions are in [src/lib/utils.ts](mdc:src/lib/utils.ts)
+- Global CSS with Tailwind configuration is in [src/app/globals.css](mdc:src/app/globals.css)
